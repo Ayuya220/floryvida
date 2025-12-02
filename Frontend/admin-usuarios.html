@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Usuarios | Flor y Vida - Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="admin-body">
+
+  <!-- SIDEBAR -->
+  <aside class="admin-sidebar">
+
+    <div class="admin-logo">
+      <img src="assets/img/logo.png" alt="Logo Flor y Vida">
+      <h2>Flor y Vida</h2>
+      <small>Panel Administrativo</small>
+    </div>
+
+    <nav class="admin-menu">
+      <a href="admin-dashboard.html" class="admin-item">Dashboard</a>
+      <a href="admin-productos.html" class="admin-item">Productos</a>
+      <a href="admin-pedidos.html" class="admin-item">Pedidos</a>
+      <a href="admin-usuarios.html" class="admin-item activo">Usuarios</a>
+    </nav>
+
+    <button class="admin-logout" onclick="cerrarSesion()">Cerrar sesión</button>
+  </aside>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="admin-main">
+
+    <h1 class="admin-title">Gestión de usuarios</h1>
+    <p class="admin-subtitle">Aquí puedes ver, editar o eliminar usuarios registrados.</p>
+
+    <span class="total-productos">Total: <span id="totalUsuariosAdmin">0</span></span>
+
+    <table class="tabla-productos" id="tablaUsuarios">
+      <thead>
+        <tr>
+          <th>Seleccionar</th>
+          <th>Nombre</th>
+          <th>Correo</th>
+          <th>Rol</th>
+        </tr>
+      </thead>
+      <tbody id="listaUsuarios"></tbody>
+    </table>
+
+  </main>
+
+  <!-- PANEL LATERAL ESTILO CARRITO -->
+  <div class="panel-lateral-pretty" id="panelAccionesUsuarios">
+
+    <h2 class="accion-titulo">Acciones</h2>
+
+    <button class="btn-accion-pretty bloqueado" id="btnEditarUsuario" disabled>Editar usuario</button>
+
+    <button class="btn-accion-pretty bloqueado" id="btnEliminarUsuario" disabled>Eliminar usuario</button>
+
+    <p id="mensajeSeleccionUsuario" class="mensaje-info-seleccion">
+      Selecciona un usuario primero
+    </p>
+
+  </div>
+
+  <!-- MODAL EDITAR USUARIO -->
+  <div id="modalUsuario" class="modal-oculto">
+    <div class="modal-contenido">
+      <h2 id="tituloUsuario">Editar usuario</h2>
+
+      <label>Nombre:</label>
+      <input type="text" id="userNombre">
+
+      <label>Correo:</label>
+      <input type="email" id="userCorreo">
+
+      <label>Rol:</label>
+      <select id="userRol">
+        <option value="cliente">Cliente</option>
+        <option value="admin">Administrador</option>
+      </select>
+
+      <div class="modal-botones">
+        <button class="btn-guardar" id="guardarUsuario">Guardar</button>
+        <button class="btn-cerrar" id="cerrarUsuario">Cancelar</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
+  

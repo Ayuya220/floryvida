@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Flor y Vida - Suscripción Floral</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body data-page="suscripcion">
+
+  <div id="header"></div>
+
+  <main class="main-content">
+
+    <!-- Hero -->
+    <section class="hero-catalogo">
+      <div class="contenedor hero-catalogo-contenido">
+        <div>
+          <h1 class="hero-catalogo-titulo">Suscripción Floral</h1>
+          <p class="hero-catalogo-descripcion">
+            Recibe flores frescas en tu hogar cada semana, quincena o mes.
+            Personaliza tu estilo, tamaño y día de entrega.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes -->
+    <section class="seccion">
+      <div class="contenedor">
+
+        <h2 class="seccion-titulo">Elige tu plan</h2>
+
+        <div class="suscripcion-grid">
+          <div class="sus-card" data-plan="semanal">
+            <h3>Plan Semanal</h3>
+            <p>1 entrega por semana</p>
+            <strong>$19.990 / semana</strong>
+          </div>
+
+          <div class="sus-card" data-plan="quincenal">
+            <h3>Plan Quincenal</h3>
+            <p>1 entrega cada 2 semanas</p>
+            <strong>$24.990 / quincena</strong>
+          </div>
+
+          <div class="sus-card" data-plan="mensual">
+            <h3>Plan Mensual</h3>
+            <p>1 entrega por mes</p>
+            <strong>$29.990 / mes</strong>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Estilos -->
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="seccion-titulo">Estilo floral</h2>
+
+        <div class="sus-estilos-grid">
+          <div class="estilo-card" data-estilo="romantico">Romántico</div>
+          <div class="estilo-card" data-estilo="elegante">Elegante</div>
+          <div class="estilo-card" data-estilo="moderno">Moderno</div>
+          <div class="estilo-card" data-estilo="campestre">Campestre</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Tamaño -->
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="seccion-titulo">Tamaño del arreglo</h2>
+
+        <div class="sus-tamanos">
+          <button class="chip-seleccion chip-tamano" data-tamano="clasico">Clásico</button>
+          <button class="chip-seleccion chip-tamano" data-tamano="deluxe">Deluxe</button>
+          <button class="chip-seleccion chip-tamano" data-tamano="premium">Premium</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Día -->
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="seccion-titulo">Día de entrega</h2>
+
+        <select id="sus-dia" class="sus-input">
+          <option value="">Selecciona un día</option>
+          <option>Lunes</option>
+          <option>Martes</option>
+          <option>Miércoles</option>
+          <option>Jueves</option>
+          <option>Viernes</option>
+          <option>Sábado</option>
+        </select>
+
+      </div>
+    </section>
+
+    <!-- Total -->
+    <section class="seccion">
+      <div class="contenedor">
+
+        <div class="sus-total">
+          <span>Total del plan:</span>
+          <strong id="sus-total-monto">$0</strong>
+        </div>
+
+        <div class="sus-acciones">
+          <button class="boton-primario" id="sus-confirmar">Confirmar suscripción</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

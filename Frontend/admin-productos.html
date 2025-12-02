@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Productos | Flor y Vida - Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="admin-body">
+
+  <!-- SIDEBAR -->
+  <aside class="admin-sidebar">
+
+    <div class="admin-logo">
+      <img src="assets/img/logo.png" alt="Logo Flor y Vida">
+      <h2>Flor y Vida</h2>
+      <small>Panel Administrativo</small>
+    </div>
+
+    <nav class="admin-menu">
+      <a href="admin-dashboard.html" class="admin-item">Dashboard</a>
+      <a href="admin-productos.html" class="admin-item activo">Productos</a>
+      <a href="admin-pedidos.html" class="admin-item">Pedidos</a>
+      <a href="admin-usuarios.html" class="admin-item">Usuarios</a>
+    </nav>
+
+    <button class="admin-logout" onclick="cerrarSesion()">Cerrar sesión</button>
+  </aside>
+
+  <!-- CONTENIDO -->
+  <main class="admin-main">
+
+    <h1 class="admin-title">Gestión de productos</h1>
+    <p class="admin-subtitle">Aquí puedes ver, agregar, editar o eliminar productos.</p>
+
+    <span class="total-productos">Total: <span id="totalProductosAdmin">0</span></span>
+
+    <!-- TABLA -->
+    <table class="tabla-productos" id="tablaProductos">
+      <thead>
+        <tr>
+          <th>Seleccionar</th>
+          <th>Imagen</th>
+          <th>Nombre</th>
+          <th>Precio</th>
+          <th>Categoría</th>
+        </tr>
+      </thead>
+      <tbody id="listaProductos"></tbody>
+    </table>
+
+  </main>
+
+  <!-- PANEL LATERAL (ACCIONES) -->
+  <!-- PANEL LATERAL ESTILO CARRITO -->
+  <div class="panel-lateral-pretty">
+
+    <h2 class="accion-titulo">Acciones</h2>
+
+    <button class="btn-accion-pretty" id="btnAgregarProducto">+ Agregar producto</button>
+
+    <button class="btn-accion-pretty bloqueado" id="btnEditarProducto" disabled>Editar producto</button>
+
+    <button class="btn-accion-pretty bloqueado" id="btnEliminarProducto" disabled>Eliminar producto</button>
+
+    <p id="mensajeSeleccion" class="mensaje-info-seleccion">
+      Selecciona un producto primero
+    </p>
+
+  </div>
+
+
+  <!-- MODAL -->
+  <div id="modalProducto" class="modal-oculto">
+    <div class="modal-contenido">
+      <h2 id="tituloModal">Agregar producto</h2>
+
+      <label>Nombre:</label>
+      <input type="text" id="prodNombre">
+
+      <label>Precio:</label>
+      <input type="number" id="prodPrecio">
+
+      <label>Categoría:</label>
+      <input type="text" id="prodCategoria">
+
+      <label>Imagen (URL o archivo):</label>
+      <input type="text" id="prodImagen">
+
+      <div class="modal-botones">
+        <button class="btn-guardar" id="guardarProducto">Guardar</button>
+        <button class="btn-cerrar" id="cerrarModal">Cancelar</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

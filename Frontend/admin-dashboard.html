@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard | Flor y Vida</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="admin-body">
+
+  <!-- SIDEBAR (usa el mismo que ya tienes configurado) -->
+  <aside class="admin-sidebar">
+
+    <div class="admin-logo">
+      <img src="assets/img/logo.png" alt="Logo Flor y Vida">
+      <h2>Flor y Vida</h2>
+      <small>Panel Administrativo</small>
+    </div>
+
+    <nav class="admin-menu">
+      <a href="admin-dashboard.html" class="admin-item activo">Dashboard</a>
+      <a href="admin-productos.html" class="admin-item">Productos</a>
+      <a href="admin-pedidos.html" class="admin-item">Pedidos</a>
+      <a href="admin-usuarios.html" class="admin-item">Usuarios</a>
+    </nav>
+
+    <button class="admin-logout" onclick="cerrarSesion()">Cerrar sesión</button>
+  </aside>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="admin-main">
+
+    <h1 class="admin-title">Panel de administración</h1>
+    <p class="admin-subtitle">Bienvenida al panel de Flor y Vida.</p>
+
+    <!-- TARJETAS -->
+    <section class="admin-cards">
+
+      <div class="admin-card">
+        <h3>Total de productos</h3>
+        <span id="totalProductos">—</span>
+      </div>
+
+      <div class="admin-card">
+        <h3>Total de pedidos</h3>
+        <span id="totalPedidos">—</span>
+      </div>
+
+      <div class="admin-card">
+        <h3>Pedidos pendientes</h3>
+        <span id="pedidosPendientes">—</span>
+      </div>
+
+      <div class="admin-card">
+        <h3>Usuarios registrados</h3>
+        <span id="totalUsuarios">—</span>
+      </div>
+
+    </section>
+
+    <!-- ACTIVIDAD RECIENTE -->
+    <section class="admin-actividad">
+      <h2>Actividad reciente</h2>
+      <ul class="actividad-lista" id="actividadLista">
+        <!-- Datos dummy se llenan desde app.js -->
+      </ul>
+    </section>
+
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

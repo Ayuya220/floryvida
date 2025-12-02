@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Flor y Vida - Detalle de producto</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body data-page="detalle">
+
+  <div id="header"></div>
+
+  <main class="main-content">
+
+    <!-- HERO DETALLE -->
+    <section class="hero-catalogo">
+      <div class="contenedor hero-catalogo-contenido">
+        <div>
+          <h1 class="hero-catalogo-titulo" id="detalle-titulo">Detalle de producto</h1>
+          <p class="hero-catalogo-descripcion" id="detalle-resumen">
+            Cargando información del arreglo floral…
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENIDO DETALLE -->
+    <section class="seccion detalle-producto">
+      <div class="contenedor">
+
+        <div class="detalle-grid">
+
+          <!-- Imagen principal -->
+          <div class="detalle-imagen-principal">
+            <img id="detalle-imagen" src="assets/img/producto-01.jpg" alt="Producto Flor y Vida">
+          </div>
+
+          <!-- Información -->
+          <div class="detalle-info">
+
+            <div class="detalle-etiquetas">
+              <span id="detalle-etiqueta" class="tarjeta-producto-etiqueta" style="display:none;"></span>
+            </div>
+
+            <div class="detalle-precio" id="detalle-precio">$0</div>
+
+            <p class="detalle-descripcion-larga" id="detalle-descripcion-larga">
+              Este arreglo floral está pensado para acompañar momentos especiales con una combinación
+              de flores suaves y elegantes.
+            </p>
+
+            <h3 class="detalle-subtitulo">Características</h3>
+            <ul class="detalle-lista">
+              <li>Arreglo realizado con flores frescas seleccionadas diariamente.</li>
+              <li>Incluye tarjeta dedicatoria personalizada.</li>
+              <li>Disponible para entrega en Santiago o retiro en tienda.</li>
+            </ul>
+
+            <h3 class="detalle-subtitulo">Cuidados recomendados</h3>
+            <ul class="detalle-lista">
+              <li>Mantener en un lugar fresco, lejos de la luz solar directa.</li>
+              <li>Cambiar el agua del florero cada 2 días.</li>
+              <li>Retirar hojas que queden bajo el agua para prolongar la vida de las flores.</li>
+            </ul>
+
+            <div class="detalle-acciones">
+              <button class="boton-primario boton-detalle-agregar">Agregar al carrito</button>
+              <button class="boton-secundario" onclick="window.history.back()">Volver atrás</button>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PRODUCTOS RELACIONADOS -->
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="seccion-titulo">Te puede interesar</h2>
+        <p class="seccion-subtitulo">
+          Otros arreglos que combinan perfecto con el estilo que estás buscando.
+        </p>
+
+        <div class="grid-catalogo">
+
+          <article class="tarjeta-producto">
+            <img src="assets/img/producto-02.jpg" alt="Centro Aurora">
+            <span class="tarjeta-producto-etiqueta">Recomendado</span>
+            <h3 class="tarjeta-producto-titulo">Centro Aurora</h3>
+            <p class="tarjeta-producto-descripcion">
+              Un centro delicado en tonos suaves para cenas y celebraciones.
+            </p>
+            <div class="tarjeta-producto-precio">$24.990</div>
+            <div class="tarjeta-producto-accion">
+              <button class="boton-primario">Agregar al carrito</button>
+            </div>
+          </article>
+
+          <article class="tarjeta-producto">
+            <img src="assets/img/producto-03.jpg" alt="Celebrar Contigo">
+            <span class="tarjeta-producto-etiqueta">Favorito</span>
+            <h3 class="tarjeta-producto-titulo">Celebrar Contigo</h3>
+            <p class="tarjeta-producto-descripcion">
+              Flores mixtas de estilo elegante para compartir momentos especiales.
+            </p>
+            <div class="tarjeta-producto-precio">$27.500</div>
+            <div class="tarjeta-producto-accion">
+              <button class="boton-primario">Agregar al carrito</button>
+            </div>
+          </article>
+
+          <article class="tarjeta-producto">
+            <img src="assets/img/novedad-01.jpg" alt="Caja Amanecer">
+            <span class="tarjeta-producto-etiqueta tarjeta-producto-etiqueta--novedad">Nuevo</span>
+            <h3 class="tarjeta-producto-titulo">Caja Amanecer</h3>
+            <p class="tarjeta-producto-descripcion">
+              Caja floral en tonos cálidos, ideal para sorprender con algo distinto.
+            </p>
+            <div class="tarjeta-producto-precio">$34.990</div>
+            <div class="tarjeta-producto-accion">
+              <button class="boton-primario">Agregar al carrito</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

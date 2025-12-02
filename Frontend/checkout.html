@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flor y Vida – Checkout</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<!-- MUY IMPORTANTE para que app.js sepa dónde está -->
+<body data-page="checkout">
+
+  <!-- HEADER DINÁMICO -->
+  <div id="header"></div>
+
+  <main class="main-content checkout-main">
+    <div class="contenedor checkout-layout">
+
+      <!-- Paso / Migas de pan -->
+      <section class="checkout-steps">
+        <div class="checkout-step checkout-step--done">
+          <span class="step-number">1</span>
+          <span class="step-label">Carrito</span>
+        </div>
+        <div class="checkout-step checkout-step--active">
+          <span class="step-number">2</span>
+          <span class="step-label">Checkout</span>
+        </div>
+        <div class="checkout-step">
+          <span class="step-number">3</span>
+          <span class="step-label">Confirmación</span>
+        </div>
+      </section>
+
+      <!-- CONTENIDO PRINCIPAL -->
+      <div class="checkout-columns">
+
+        <!-- COLUMNA IZQUIERDA: datos -->
+        <section class="checkout-col checkout-col-form">
+
+          <!-- Método de entrega -->
+          <article class="checkout-card">
+            <h2 class="checkout-card-titulo">Método de entrega</h2>
+            <p class="checkout-card-texto">
+              Elige cómo deseas recibir tus flores.
+            </p>
+
+            <div class="checkout-chips">
+              <button
+                type="button"
+                class="chip-entrega chip-entrega--activo"
+                data-tipo="delivery">
+                🚚 Delivery a domicilio
+              </button>
+
+              <button
+                type="button"
+                class="chip-entrega"
+                data-tipo="retiro">
+                🛍️ Retiro en tienda
+              </button>
+            </div>
+          </article>
+
+          <!-- Datos de envío (solo delivery) -->
+          <article class="checkout-card" id="delivery-form">
+            <h2 class="checkout-card-titulo">Dirección de entrega</h2>
+
+            <div class="form-grid">
+              <div class="form-grupo">
+                <label for="chk-nombre">Nombre de quien recibe</label>
+                <input id="chk-nombre" type="text" placeholder="Ej: Daniela López" />
+              </div>
+
+              <div class="form-grupo">
+                <label for="chk-telefono">Teléfono de contacto</label>
+                <input id="chk-telefono" type="tel" placeholder="+56 9 1234 5678" />
+              </div>
+
+              <div class="form-grupo form-grupo-full">
+                <label for="chk-direccion">Dirección</label>
+                <input id="chk-direccion" type="text" placeholder="Calle y número" />
+              </div>
+
+              <div class="form-grupo">
+                <label for="chk-comuna">Comuna</label>
+                <select id="chk-comuna">
+                  <option value="">Selecciona una comuna</option>
+                  <option value="Providencia">Providencia</option>
+                  <option value="Las Condes">Las Condes</option>
+                  <option value="Ñuñoa">Ñuñoa</option>
+                  <option value="Santiago">Santiago</option>
+                </select>
+              </div>
+
+              <div class="form-grupo">
+                <label for="chk-codpostal">Código postal</label>
+                <input id="chk-codpostal" type="text" maxlength="7" placeholder="7 dígitos" />
+              </div>
+            </div>
+
+            <p class="checkout-ayuda">
+              Usamos estos datos solo para realizar la entrega de tu pedido.
+            </p>
+          </article>
+
+          <!-- Fecha y horario -->
+          <article class="checkout-card">
+            <h2 class="checkout-card-titulo">Fecha y horario</h2>
+
+            <div class="form-grid">
+              <div class="form-grupo">
+                <label for="chk-fecha">Fecha de entrega</label>
+                <input id="chk-fecha" type="date" />
+              </div>
+
+              <div class="form-grupo">
+                <label for="chk-horario">Horario</label>
+                <select id="chk-horario">
+                  <option value="">Selecciona un horario</option>
+                  <option value="10:00 - 14:00">10:00 - 14:00</option>
+                  <option value="14:00 - 18:00">14:00 - 18:00</option>
+                  <option value="18:00 - 21:00">18:00 - 21:00</option>
+                </select>
+              </div>
+            </div>
+
+            <p class="checkout-ayuda">
+              Haremos todo lo posible por entregar dentro del tramo escogido. 💐
+            </p>
+          </article>
+
+        </section>
+
+        <!-- COLUMNA DERECHA: resumen -->
+        <aside class="checkout-col checkout-col-resumen">
+
+          <!-- Resumen productos -->
+          <section class="checkout-card checkout-resumen">
+            <h2 class="checkout-card-titulo">Resumen del pedido</h2>
+
+            <div id="chk-lista-productos" class="chk-lista-productos">
+              <!-- Se llena desde app.js (cargarProductosCheckout) -->
+            </div>
+
+            <div class="checkout-totales">
+              <div class="checkout-total-fila">
+                <span>Subtotal</span>
+                <strong id="chk-subtotal">$0</strong>
+              </div>
+              <div class="checkout-total-fila">
+                <span>Delivery</span>
+                <strong id="chk-delivery">$0</strong>
+              </div>
+              <div class="checkout-total-fila checkout-total-fila--final">
+                <span>Total</span>
+                <strong id="chk-total">$0</strong>
+              </div>
+            </div>
+
+            <button id="chk-confirmar" class="boton-primario checkout-boton">
+              Confirmar pedido
+            </button>
+
+            <p class="checkout-ayuda-centro">
+              Al continuar irás a la pantalla de pago para completar tu compra.
+            </p>
+          </section>
+
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER DINÁMICO -->
+  <div id="footer"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

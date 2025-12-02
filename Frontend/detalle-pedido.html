@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Flor y Vida - Detalle de pedido</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body data-page="detalle-pedido">
+
+  <div id="header"></div>
+
+  <main class="main-content">
+
+    <!-- HERO DETALLE PEDIDO -->
+    <section class="hero-catalogo">
+      <div class="contenedor hero-catalogo-contenido">
+        <div>
+          <h1 class="hero-catalogo-titulo">Detalle del pedido</h1>
+          <p class="hero-catalogo-descripcion" id="dp-resumen">
+            Cargando la información de tu pedido…
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENIDO -->
+    <section class="seccion detalle-pedido">
+      <div class="contenedor detalle-pedido-grid">
+
+        <div class="detalle-pedido-bloque">
+          <h2 class="detalle-pedido-titulo">Información general</h2>
+          <p><strong>Número de pedido:</strong> <span id="dp-numero">-</span></p>
+          <p><strong>Fecha de compra:</strong> <span id="dp-fecha">-</span></p>
+          <p><strong>Estado:</strong>
+            <span id="dp-estado" class="estado-chip">-</span>
+          </p>
+          <p><strong>Método de entrega:</strong> <span id="dp-metodo">-</span></p>
+          <p><strong>Fecha de entrega:</strong> <span id="dp-fecha-entrega">-</span></p>
+          <p><strong>Horario:</strong> <span id="dp-horario">-</span></p>
+        </div>
+
+        <div class="detalle-pedido-bloque">
+          <h2 class="detalle-pedido-titulo">Dirección de entrega</h2>
+          <p id="dp-direccion">-</p>
+          <p><strong>Código postal:</strong> <span id="dp-cod-postal">-</span></p>
+          <p><strong>Contacto:</strong> <span id="dp-contacto">-</span></p>
+
+          <div class="detalle-acciones detalle-acciones-pedido">
+            <button class="boton-secundario" onclick="window.history.back()">Volver a mis pedidos</button>
+            <button class="boton-primario btn-dp-repetir">Repetir pedido</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PRODUCTOS DEL PEDIDO -->
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="seccion-titulo">Productos incluidos</h2>
+        <p class="seccion-subtitulo">
+          Estos son los arreglos y productos que forman parte de tu pedido.
+        </p>
+
+        <div class="tabla-pedido-contenedor">
+          <table class="tabla-pedido">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Precio unitario</th>
+                <th>Subtotal</th>
+              </tr>
+            </thead>
+            <tbody id="dp-productos">
+              <!-- Relleno por JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <div class="detalle-total-pedido">
+          <span>Total del pedido:</span>
+          <strong id="dp-total">$0</strong>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

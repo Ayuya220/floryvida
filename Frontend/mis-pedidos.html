@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Flor y Vida - Mis pedidos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body data-page="mis-pedidos">
+
+  <div id="header"></div>
+
+  <main class="main-content">
+
+    <!-- HERO MIS PEDIDOS -->
+    <section class="hero-catalogo">
+      <div class="contenedor hero-catalogo-contenido">
+        <div>
+          <h1 class="hero-catalogo-titulo">Mis pedidos</h1>
+          <p class="hero-catalogo-descripcion">
+            Revisa el estado de tus pedidos, vuelve a comprar tus arreglos favoritos
+            y gestiona cambios cuando sea posible.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTROS -->
+    <section class="seccion seccion-filtros">
+      <div class="contenedor filtros-pedidos">
+
+        <div class="filtros-catalogo-grupo">
+          <span class="filtros-label">Estado:</span>
+          <button class="chip-filtro chip-estado chip-filtro--activo" data-estado="todos">Todos</button>
+          <button class="chip-filtro chip-estado" data-estado="Recibido">Recibido</button>
+          <button class="chip-filtro chip-estado" data-estado="Preparando">Preparando</button>
+          <button class="chip-filtro chip-estado" data-estado="En camino">En camino</button>
+          <button class="chip-filtro chip-estado" data-estado="Para retirar">Para retirar</button>
+          <button class="chip-filtro chip-estado" data-estado="Completado">Completado</button>
+          <button class="chip-filtro chip-estado" data-estado="Cancelado">Cancelado</button>
+        </div>
+
+        <div class="filtros-catalogo-grupo filtros-fecha">
+          <span class="filtros-label">Fecha:</span>
+          <input type="date" id="filtro-desde" class="input-fecha">
+          <span class="filtros-label">a</span>
+          <input type="date" id="filtro-hasta" class="input-fecha">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LISTA DE PEDIDOS -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div id="lista-pedidos" class="lista-pedidos">
+          <!-- Se rellena por JS -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

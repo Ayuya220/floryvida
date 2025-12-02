@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pedidos | Flor y Vida - Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="admin-body">
+
+  <!-- SIDEBAR -->
+  <aside class="admin-sidebar">
+
+    <div class="admin-logo">
+      <img src="assets/img/logo.png" alt="Logo Flor y Vida">
+      <h2>Flor y Vida</h2>
+      <small>Panel Administrativo</small>
+    </div>
+
+    <nav class="admin-menu">
+      <a href="admin-dashboard.html" class="admin-item">Dashboard</a>
+      <a href="admin-productos.html" class="admin-item">Productos</a>
+      <a href="admin-pedidos.html" class="admin-item activo">Pedidos</a>
+      <a href="admin-usuarios.html" class="admin-item">Usuarios</a>
+    </nav>
+
+    <button class="admin-logout" onclick="cerrarSesion()">Cerrar sesión</button>
+  </aside>
+
+  <!-- CONTENIDO -->
+  <main class="admin-main">
+
+    <h1 class="admin-title">Gestión de pedidos</h1>
+    <p class="admin-subtitle">Aquí puedes revisar, actualizar o eliminar pedidos.</p>
+
+    <table class="tabla-productos" id="tablaPedidos">
+      <thead>
+        <tr>
+          <th>Seleccionar</th>
+          <th>ID</th>
+          <th>Cliente</th>
+          <th>Total</th>
+          <th>Estado</th>
+          <th>Fecha</th>
+        </tr>
+      </thead>
+      <tbody id="listaPedidos"></tbody>
+    </table>
+
+  </main>
+
+  <!-- PANEL LATERAL ESTILO CARRITO -->
+  <div class="panel-lateral-pretty" id="panelAccionesPedidos">
+
+    <h2 class="accion-titulo">Acciones</h2>
+
+    <button class="btn-accion-pretty bloqueado" id="btnCambiarEstado" disabled>Cambiar estado</button>
+    <button class="btn-accion-pretty bloqueado" id="btnVerDetalle" disabled>Ver detalle</button>
+    <button class="btn-accion-pretty bloqueado" id="btnEliminarPedido" disabled>Eliminar pedido</button>
+
+    <p id="mensajeSeleccionPedido" class="mensaje-info-seleccion">
+      Selecciona un pedido primero
+    </p>
+
+  </div>
+
+  <!-- MODAL DETALLE PEDIDO -->
+  <div id="modalDetallePedido" class="modal-oculto">
+    <div class="modal-contenido">
+      <h2>Detalle del pedido</h2>
+
+      <div id="contenidoDetallePedido">
+        <!-- Se llena desde JS -->
+      </div>
+
+      <div class="modal-botones">
+        <button class="btn-cerrar" id="cerrarDetalle">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flor y Vida – Pago</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body data-page="pago">
+
+  <div id="header"></div>
+
+  <main class="main-content pago-main">
+    <div class="contenedor pago-contenedor">
+
+      <h1 class="pago-titulo">Método de Pago</h1>
+      <p class="pago-subtitulo">Selecciona tu método preferido para finalizar la compra 💐</p>
+
+      <!-- OPCIONES DE PAGO -->
+    <!-- MÉTODOS DE PAGO -->
+    <div class="pago-metodos">
+
+      <!-- Tarjeta -->
+      <div class="pago-metodo-card" data-metodo="tarjeta">
+        <div class="pago-metodo-header">💳 Tarjeta</div>
+        <p class="pago-metodo-desc">Visa, MasterCard, Débito y Crédito.</p>
+      </div>
+
+      <!-- Flow -->
+      <div class="pago-metodo-card" data-metodo="flow">
+        <div class="pago-metodo-header">⚡ Flow</div>
+        <p class="pago-metodo-desc">Pago rápido con Flow (simulado).</p>
+      </div>
+
+      <!-- Transferencia -->
+      <div class="pago-metodo-card" data-metodo="transferencia">
+        <div class="pago-metodo-header">🏦 Transferencia</div>
+        <p class="pago-metodo-desc">Transferencia bancaria manual.</p>
+      </div>
+
+    </div>
+
+
+      <div class="pago-grid">
+
+        <!-- FORMULARIO TARJETA -->
+        <section id="form-tarjeta" class="pago-formulario metodo-form">
+          <h2 class="pago-card-titulo">Tarjeta de débito o crédito</h2>
+
+          <div class="form-grupo">
+            <label for="pg-numero">Número de tarjeta</label>
+            <input id="pg-numero" type="text" maxlength="16" placeholder="XXXX XXXX XXXX XXXX">
+          </div>
+
+          <div class="form-grid">
+            <div class="form-grupo">
+              <label for="pg-exp">Expiración (MM/AA)</label>
+              <input id="pg-exp" type="text" maxlength="5" placeholder="MM/AA">
+            </div>
+
+            <div class="form-grupo">
+              <label for="pg-cvv">CVV</label>
+              <input id="pg-cvv" type="text" maxlength="3" placeholder="***">
+            </div>
+          </div>
+
+          <div class="form-grupo">
+            <label for="pg-nombre">Nombre del titular</label>
+            <input id="pg-nombre" type="text" placeholder="Como aparece en la tarjeta">
+          </div>
+
+          <button id="pg-pagar" class="boton-primario pago-boton">Pagar con tarjeta</button>
+        </section>
+
+
+        <!-- FORMULARIO FLOW -->
+        <section id="form-flow" class="pago-formulario metodo-form" style="display:none;">
+          <h2 class="pago-card-titulo">Pagar con Flow</h2>
+          <p class="pago-ayuda">
+            Serás redirigida a Flow (simulado) y luego volverás a esta página.
+          </p>
+
+          <button id="pg-flow" class="boton-primario pago-boton" style="background:#3b7cff;">
+            Ir a Flow
+          </button>
+        </section>
+
+
+        <!-- FORMULARIO TRANSFERENCIA -->
+        <section id="form-transferencia" class="pago-formulario metodo-form" style="display:none;">
+          <h2 class="pago-card-titulo">Transferencia Bancaria</h2>
+
+          <p><strong>Banco:</strong> BancoEstado</p>
+          <p><strong>Cuenta:</strong> 12-345-67890</p>
+          <p><strong>Tipo:</strong> Cuenta Vista</p>
+          <p><strong>RUT:</strong> 12.345.678-9</p>
+          <p><strong>Titular:</strong> Flor y Vida SPA</p>
+          <br>
+
+          <div class="form-grupo">
+            <label for="pg-comprobante">Número de comprobante</label>
+            <input id="pg-comprobante" type="text" placeholder="Ej: 78451239">
+          </div>
+
+          <button id="pg-transfer" class="boton-primario pago-boton">
+            Confirmar transferencia
+          </button>
+        </section>
+
+
+        <!-- RESUMEN -->
+        <aside class="pago-card pago-resumen">
+          <h2 class="pago-card-titulo">Resumen</h2>
+
+          <div class="pago-resumen-linea">
+            <span>Subtotal</span>
+            <strong id="pg-subtotal">$0</strong>
+          </div>
+
+          <div class="pago-resumen-linea">
+            <span>Delivery</span>
+            <strong id="pg-delivery">$0</strong>
+          </div>
+
+          <div class="pago-resumen-linea pago-total-final">
+            <span>Total</span>
+            <strong id="pg-total">$0</strong>
+          </div>
+
+          <button id="pg-pagar" class="boton-primario pago-boton">
+            Pagar ahora
+          </button>
+
+          <p class="pago-ayuda">
+            Tus datos se procesan de forma segura 🌸
+          </p>
+        </aside>
+
+      </div>
+
+    </div>
+  </main>
+
+  <div id="footer"></div>
+  <script src="assets/js/app.js"></script>
+  <script>
+    // Activar tarjetas de selección visualmente
+    document.querySelectorAll('.pago-metodo-card').forEach(card => {
+      card.addEventListener('click', () => {
+        document.querySelectorAll('.pago-metodo-card')
+          .forEach(c => c.classList.remove('metodo-activo'));
+
+        card.classList.add('metodo-activo');
+        card.querySelector('input[type=radio]').checked = true;
+
+        const metodo = card.dataset.metodo;
+
+        // Mostrar u ocultar formulario según método
+        document.getElementById('form-tarjeta').style.display =
+          metodo === 'tarjeta' ? 'block' : 'none';
+      });
+    });
+  </script>
+
+</body>
+</html>

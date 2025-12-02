@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pago exitoso – Flor y Vida</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body data-page="pago-exitoso">
+
+  <div id="header"></div>
+
+  <main class="main-content pago-final-main">
+    <div class="pago-final-grid">
+      <div class="pago-final-box">
+
+        <h1 class="pago-final-titulo">✨ ¡Pago exitoso! ✨</h1>
+        <p class="pago-subtitulo">
+          Muchas gracias por tu compra 💐  
+          Tu pedido ya fue recibido y está en preparación.
+        </p>
+
+        <div class="boleta-box">
+          <h2>Boleta electrónica</h2>
+
+          <p><strong>Número de boleta:</strong> <span id="bx-numero">-</span></p>
+          <p><strong>Total pagado:</strong> <span id="bx-total">$0</span></p>
+          <p><strong>Fecha:</strong> <span id="bx-fecha">-</span></p>
+        </div>
+
+        <button class="boton-primario pago-final-boton"
+                onclick="window.location.href='mis-pedidos.html'">
+          Ver mis pedidos
+        </button>
+
+        <button class="boton-secundario pago-final-boton"
+                onclick="window.location.href='index.html'">
+          Volver al inicio
+        </button>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

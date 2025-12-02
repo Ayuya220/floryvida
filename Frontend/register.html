@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registrarse - Flor y Vida</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body data-page="register">
+
+  <div id="header"></div>
+
+  <main class="main-content">
+
+    <section class="seccion">
+      <div class="contenedor login-contenedor">
+
+        <h1 class="login-titulo">Crear cuenta</h1>
+
+        <p class="login-subtitulo">Regístrate para comprar, ver tus pedidos y acceder a beneficios.</p>
+
+        <!-- FORMULARIO -->
+        <div class="login-formulario">
+
+          <label class="login-label">Nombre completo</label>
+          <input type="text" id="reg-nombre" class="login-input" placeholder="Ej: María González">
+
+          <label class="login-label">Correo electrónico</label>
+          <input type="email" id="reg-correo" class="login-input" placeholder="correo@ejemplo.com">
+
+          <label class="login-label">Contraseña</label>
+          <input type="password" id="reg-pass" class="login-input" placeholder="Mínimo 6 caracteres">
+
+          <label class="login-label">Repetir contraseña</label>
+          <input type="password" id="reg-pass2" class="login-input" placeholder="Vuelve a escribir la contraseña">
+
+          <button class="boton-primario" id="reg-crear">Crear cuenta</button>
+
+          <p class="login-error" id="reg-error"></p>
+
+          <p style="text-align:center; margin-top:1rem;">
+            ¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a>.
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

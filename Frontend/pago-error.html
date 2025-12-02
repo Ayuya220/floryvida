@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Error de pago – Flor y Vida</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body data-page="pago-error">
+
+  <div id="header"></div>
+
+  <main class="main-content pago-final-main">
+    <div class="pago-final-grid">
+      <div class="pago-final-box">
+
+        <h1 class="pago-final-titulo error">❌ Error en el pago</h1>
+        <p class="pago-subtitulo">
+          Algo salió mal con tu transacción.  
+          No te preocupes, puedes intentar nuevamente.
+        </p>
+
+        <button class="boton-primario pago-final-boton"
+                onclick="window.location.href='pago.html'">
+          Reintentar pago
+        </button>
+
+        <button class="boton-secundario pago-final-boton"
+                onclick="window.location.href='carrito.html'">
+          Volver al carrito
+        </button>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

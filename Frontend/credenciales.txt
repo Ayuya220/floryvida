@@ -1,0 +1,24 @@
+==== CREDENCIALES DE PRUEBA ====  
+
+[ CLIENTE ]
+correo: cliente1@gmail.com
+contraseña: cliente123
+
+correo: maria@florvida.cl
+contraseña: flores2025
+
+
+[ ADMIN ]
+correo: admin1@florvida.cl
+contraseña: admin123
+
+correo: sofia.admin@florvida.cl
+contraseña: gestion2025
+
+
+[ DESPACHADOR ]
+correo: despacho1@florvida.cl
+contraseña: ruta123
+
+correo: camilo.rutas@florvida.cl
+contraseña: entregas2025

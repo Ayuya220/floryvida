@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Panel Despachador | Flor y Vida</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body data-page="despacho">
+
+  <!-- SIDEBAR DESPACHADOR -->
+  <aside class="admin-sidebar">
+    <div class="admin-logo">
+      <img src="assets/img/logo.png" alt="Flor y Vida" class="admin-logo-img">
+      <span class="admin-logo-text">Despachador</span>
+    </div>
+
+    <nav class="admin-menu">
+      <a href="despacho.html" class="admin-menu-item admin-menu-item--activo">Mis entregas</a>
+      <a href="#" class="admin-menu-item" onclick="cerrarSesion()">Cerrar sesión</a>
+    </nav>
+  </aside>
+
+  <!-- CONTENIDO -->
+  <main class="admin-main">
+
+    <h1 class="admin-titulo">Entregas del día</h1>
+    <p class="admin-subtitulo">Pedidos asignados a tu ruta de hoy.</p>
+
+    <!-- FILTROS -->
+    <div class="despacho-filtros">
+      <button class="chip-entrega chip-despacho" data-estado="pendiente">Pendientes</button>
+      <button class="chip-entrega chip-despacho" data-estado="entregado">Entregados</button>
+      <button class="chip-entrega chip-despacho chip-entrega--activo" data-estado="todos">Todos</button>
+    </div>
+
+    <!-- TABLA -->
+    <div class="tabla-admin-contenedor">
+      <table class="tabla-admin">
+        <thead>
+          <tr>
+            <th>ID Pedido</th>
+            <th>Cliente</th>
+            <th>Dirección</th>
+            <th>Horario</th>
+            <th>Estado</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody id="despacho-lista">
+          <!-- JS rellenará -->
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>
